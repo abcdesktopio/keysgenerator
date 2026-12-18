@@ -1,8 +1,7 @@
 # keysgenerator
 
-`Keygenerator` is a helper Docker image that provides tools to generate SSL public/private key pairs and store them in Kubernetes secrets when they don't already exist. 
-This functionality is used to create self-signed certificates for internal communication between different services or pods within abcdesktop.
-
+`keygenerator` is a helper container image that provides tools to generate SSL public/private key pairs and store them in Kubernetes secrets when they don't already exist. This functionality is used to create self-signed certificates for internal communication between different services or pods within abcdesktop.
+ 
 ## Usage
 
 In the Helm chart, the `keysgenerator` image is utilized by `jobs` to generate keys by executing the following command:
